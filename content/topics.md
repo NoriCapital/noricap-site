@@ -27,7 +27,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] SBA loans to buy a business: the 1.25x coverage rule from October 2026 (2026-11-27, https://heytilo.ai/guides/sba-loan-buy-business.html)
 - [x] CDFI loans: what they are and how to find one near you (2026-11-30, https://heytilo.ai/guides/cdfi-loans.html)
 - [x] USDA Business & Industry loans for rural businesses (2026-12-01, https://heytilo.ai/guides/usda-business-industry-loans.html)
-- [ ] Export financing: SBA export loans and EXIM working capital
+- [x] Export financing: SBA export loans and EXIM working capital (2026-12-02, https://heytilo.ai/guides/export-financing-sba-exim.html)
 - [ ] SBIR and STTR: federal R&D funding for small businesses
 - [ ] Small business grants that actually exist (federal, state, local) and how to avoid grant scams
 - [ ] SBA disaster loans (EIDL): when they're available and how to apply
