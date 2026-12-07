@@ -11,8 +11,10 @@ http://www.noricap.com/*     https://heytilo.ai/:splat    301!
 /calculators/loan-payment    /calculators/loan-payment.html    301
 /calculators/cash-runway    /calculators/cash-runway.html    301
 /calculators/how-much-can-i-borrow    /calculators/how-much-can-i-borrow.html    301
-/for-accountants    /for-accountants.html    301
-/accountants    /for-accountants.html    301
+# For accountants page retired December 6, 2026 (not working with accountants to start)
+/for-accountants    /    301
+/for-accountants.html    /    301
+/accountants    /    301
 /how-it-works    /how-it-works.html    301
 /what-tilo-does    /how-it-works.html    301
 /what-tilo-does.html    /how-it-works.html    301
