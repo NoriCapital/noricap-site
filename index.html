@@ -299,6 +299,15 @@ h1,h2,h3,.serif{font-weight:350}
 .showcase .hero-pic .f2{top:24%;right:5%;width:220px}
 @media (max-width:1100px){.showcase .hero-pic .float{display:none}}
 @media (max-width:640px){.hero{min-height:0}.hero .wrap{padding-top:72px;padding-bottom:64px}.hero .cta .btn{width:100%}.showcase{padding-top:56px}.showcase .hero-pic{padding:48px 12px 40px}.showcase .hero-pic .mock{margin:0}}
+/* What we do: four services (Pratibha, December 7, 2026) */
+.svc-lede{margin:0;color:var(--ink-2);font-size:18px;max-width:560px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.svc article{background:#fff;border:1px solid #E3DDCF;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.svc .n{font-family:var(--mono);font-size:13px;color:#120C08;background:#FFE9D6;border-radius:999px;padding:4px 10px;align-self:flex-start}
+.svc h3{font-size:24px;line-height:1.15;margin:0}
+.svc p{margin:0;color:var(--ink-2)}
+@media (max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.svc{grid-template-columns:minmax(0,1fr)}.svc article{padding:24px}}
 </style>
 </head>
 <body>
@@ -327,6 +336,22 @@ h1,h2,h3,.serif{font-weight:350}
       </div>
     </div>
   </div>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="center">
+        <p class="kicker">What we do</p>
+        <h2 id="svc-h">Four jobs, done for you.</h2>
+        <p class="svc-lede">Most owners don't have a finance team. Tilo does the four money jobs that keep a business healthy.</p>
+      </div>
+      <div class="svc">
+        <article><span class="n">01</span><h3>Bookkeeping</h3><p>Our bookkeepers keep your books accurate and up to date each month, so your numbers are always ready when you need them.</p></article>
+        <article><span class="n">02</span><h3>Collecting what you're owed</h3><p>Tilo finds customers who are paying late and drafts a reminder for each one. You approve it, and it goes out. Money comes in sooner.</p></article>
+        <article><span class="n">03</span><h3>Managing your cash</h3><p>See what's coming in and going out, week by week. Tilo checks your cash every day and warns you early if it's going to get tight.</p></article>
+        <article><span class="n">04</span><h3>Connecting you with lenders and investors</h3><p>When you need a loan or other funding, we show you how much your business can support and introduce you to lenders and investors who fit.</p></article>
+      </div>
+    </div>
+  </section>
 
   <section id="wins" aria-labelledby="wins-h">
     <div class="wrap">
