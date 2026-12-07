@@ -205,7 +205,7 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Tilo home"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#120C08"/><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="2.4" stroke-linejoin="round"/></svg>tilo</a>
-    <nav aria-label="Main"><a class="opt" href="/how-it-works.html">How it works</a><a href="https://app.heytilo.ai/login">Sign in</a></nav>
+    <nav aria-label="Main"><a class="opt" href="/how-it-works.html">How it works</a><a class="opt nl-link" href="https://news.heytilo.ai/subscribe?utm_source=heytilo.ai&amp;utm_medium=nav&amp;utm_campaign=home">Free newsletter</a><a href="https://app.heytilo.ai/login">Sign in</a></nav>
     <a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="nav">Book a call</a>
   </div>
 </header>
@@ -220,6 +220,7 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
         <div class="cta">
           <a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="hero">Book a free 30-minute call</a>
           <p class="fine">Pick a time that suits you · No cost, no obligation · Never changes your books</p>
+          <p class="alt">Not ready to talk? <a class="nl-link" href="https://news.heytilo.ai/subscribe?utm_source=heytilo.ai&amp;utm_medium=hero&amp;utm_campaign=home">Get the free weekday newsletter</a>: money you can find and save, in 3 minutes.</p>
         </div>
       </div>
       <div class="hero-pic">
@@ -430,6 +431,7 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
     });
   });
 
+  document.querySelectorAll('a.nl-link').forEach(function(a){ a.addEventListener('click',function(){ if(window.gtag) gtag('event','newsletter_click',{location:(a.closest('.hero')?'hero':'nav')}); }); });
   // "Book a call" opens the Calendly popup (Tilo Discovery Call, 30 min); without the script the link opens Calendly.
   document.querySelectorAll('a.book-call').forEach(function(a){
     a.addEventListener('click',function(e){
