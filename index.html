@@ -13,8 +13,8 @@
 </script>
 
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tilo · Your AI CFO</title>
-<meta name="description" content="Tilo is the AI CFO for owner-led businesses. Connect QuickBooks or Xero (read-only) and see how much cash you will have over the next 3 months, what is costing you money, and what you could borrow.">
+<title>Tilo · Your cash, watched every day</title>
+<meta name="description" content="Tilo watches your business cash every day. Connect QuickBooks or Xero and get a warning weeks before you run short, plus what is costing you money and what you could borrow.">
 <meta property="og:title" content="Tilo · The AI CFO for small business owners">
 <meta property="og:description" content="Tilo reads your QuickBooks or Xero books and tells you where your cash is heading, what is costing you money, and how much you could borrow.">
 <meta property="og:type" content="website">
@@ -79,7 +79,7 @@ section{padding:112px 0 0}
 .hero{padding:56px 0 0}
 .hero .wrap{display:flex;flex-wrap:wrap;gap:48px 64px;align-items:center}
 .hero-copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
-.hero h1{font-weight:300;font-size:clamp(46px,6.2vw,84px);line-height:.98;letter-spacing:-.03em}
+.hero h1{font-weight:300;font-size:clamp(44px,5.6vw,76px);line-height:.98;letter-spacing:-.03em}
 .hero-copy > p{margin:0;font-size:21px;line-height:1.45;color:var(--ink-2);max-width:560px}
 .hero-copy > p.kicker{font-size:13px;color:var(--brand-ink)}
 .hero-copy > p b{color:var(--ink);font-weight:500}
@@ -119,6 +119,14 @@ ol.steps{padding:0}
 .feat p{margin:0;color:var(--ink-2)}
 .feat.dark{background:var(--ink);color:#fff}.feat.dark p{color:rgba(255,255,255,.75)}.feat.dark .k{color:var(--accent)}
 
+/* before/after */
+.cmp-box{margin-top:40px;background:#fff;border-radius:20px;overflow:hidden}
+.cmp{width:100%;border-collapse:collapse;font-size:17px;line-height:1.45}
+.cmp th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;padding:18px 28px;background:var(--stone);color:var(--ink-2)}
+.cmp th:last-child{background:var(--ink);color:#fff}
+.cmp td{padding:18px 28px;border-top:1px solid var(--rule);vertical-align:top;width:50%;color:var(--ink-2)}
+.cmp td:last-child{color:var(--ink);font-weight:500;background:#FBFDFE}
+@media (max-width:640px){.cmp{font-size:15.5px}.cmp th,.cmp td{padding:14px 16px}}
 /* price */
 .price{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(28px,5vw,64px);display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center}
 .price > div{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px}
@@ -206,9 +214,9 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
   <div class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <p class="kicker">The AI CFO for owner-led businesses</p>
-        <h1>Know how much cash you&rsquo;ll have, 3 months ahead.</h1>
-        <p>Tilo connects to <b>QuickBooks or Xero</b> (read-only) and shows you, in plain English, where your cash is heading, what's costing you money, and how much you could borrow.</p>
+        <p class="kicker">Automatic cash alerts for small businesses</p>
+        <h1>Your cash,<br>watched every&nbsp;day.</h1>
+        <p>Tilo connects to <b>QuickBooks or Xero</b>, checks your money every day, and warns you weeks before you're short. So payroll is never a surprise.</p>
         <div class="cta">
           <a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="hero">Book a free 30-minute call</a>
           <p class="fine">Pick a time that suits you · No cost, no obligation · Never changes your books</p>
@@ -251,6 +259,16 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
         <li><h3>Connect your books</h3><p>QuickBooks or Xero, a spreadsheet, or 10 quick questions. Tilo only reads; nothing in your books changes.</p></li>
         <li><h3>Know what to do next</h3><p>Your bank balance for the next 3 months, every issue with a dollar figure, and a plain answer to any question about your numbers.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <div class="center">
+        <p class="kicker">Before and after</p>
+        <h2 id="cmp-h">No more money surprises.</h2>
+      </div>
+      <div class="cmp-box"><table class="cmp"><thead><tr><th>Without Tilo</th><th>With Tilo</th></tr></thead><tbody><tr><td>You find out cash is tight when the bank balance is low.</td><td>Tilo warns you weeks ahead.</td></tr><tr><td>Late invoices sit until someone remembers to chase them.</td><td>Tilo drafts the reminder. You press Send.</td></tr><tr><td>Costs creep up and nobody notices.</td><td>Tilo flags it, with the dollar amount.</td></tr><tr><td>You guess whether you can afford a hire or a truck.</td><td>You see what it does to your cash first.</td></tr><tr><td>Your numbers live in a spreadsheet only you understand.</td><td>Plain-English answers to any money question.</td></tr></tbody></table></div>
     </div>
   </section>
 
@@ -345,7 +363,7 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
 
   <div class="wrap">
     <div class="close center" style="max-width:none">
-      <h2>Know your cash before payroll night.</h2>
+      <h2>Ready to stop guessing about cash?</h2>
       <p class="lead">30 minutes, no cost, no obligation.</p>
       <a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="close">Book a free call</a>
     </div>
