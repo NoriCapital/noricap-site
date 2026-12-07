@@ -29,7 +29,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='7' fill='%23120C08'/%3E%3Cpath d='M7.5 8h11M13 8v11' fill='none' stroke='%23F9F8F5' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tilo","url":"https://heytilo.ai/","logo":"https://heytilo.ai/apple-touch-icon.png","email":"hello@heytilo.ai","description":"Tilo is the AI CFO for owner-led businesses: it reads your QuickBooks or Xero books, finds where cash and margin slip away, and answers questions about your numbers.","areaServed":"US"}</script>
 <script type="application/ld+json" id="faq-ld">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What does Tilo do?","acceptedAnswer":{"@type":"Answer","text":"Tilo is an always-on cash monitor for small businesses. It connects to QuickBooks or Xero, read-only, and shows how much cash you will have, week by week, for the next 3 months, the issues costing you money with a dollar figure on each, and how much you could borrow. You can also ask it questions about your own numbers in plain English."}},
@@ -40,11 +40,12 @@
 ]}</script>
 <style>
 :root{
-  --bg:#F9F8F5; --white:#FFFFFF; --ink:#120C08; --ink-2:#666666; --stone:#F3F0E9; --stone-2:#EDE8DE;
-  --rule:#E3DDCF; --rule-2:#D8D1C0; --brand:#259BC6; --brand-ink:#1A7398; --brand-soft:#DDF3F9;
+  --bg:#F9F8F5; --white:#FFFFFF; --ink:#120C08; --ink-2:#666666; --stone:#EDECE1; --stone-2:#E6E3D6;
+  --rule:#E3DDCF; --rule-2:#D8D1C0; --brand:#120C08; --brand-ink:#120C08; --brand-soft:#EDECE1;
   --accent:#FF740A; --accent-soft:#FFE9D6;
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -125,12 +126,12 @@ ol.steps{padding:0}
 .cmp th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;padding:18px 28px;background:var(--stone);color:var(--ink-2)}
 .cmp th:last-child{background:var(--ink);color:#fff}
 .cmp td{padding:18px 28px;border-top:1px solid var(--rule);vertical-align:top;width:50%;color:var(--ink-2)}
-.cmp td:last-child{color:var(--ink);font-weight:500;background:#FBFDFE}
+.cmp td:last-child{color:var(--ink);font-weight:500;background:#FFFFFF}
 @media (max-width:640px){.cmp{font-size:15.5px}.cmp th,.cmp td{padding:14px 16px}}
 /* price */
 .price{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(28px,5vw,64px);display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center}
 .price > div{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px}
-.price .kicker{color:#8FD3EA}
+.price .kicker{color:#FF740A}
 .price .amt{font-family:var(--serif);font-weight:300;font-size:clamp(64px,8vw,104px);line-height:.9;letter-spacing:-.04em}
 .price .amt small{font-family:var(--sans);font-size:18px;letter-spacing:0;color:rgba(255,255,255,.75)}
 .price p{margin:0;color:rgba(255,255,255,.8);font-size:17px}
@@ -198,6 +199,78 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
   .close{margin-top:80px}
 }
 @media (max-width:380px){.brand{font-size:24px}.nav .btn{padding:10px 14px;font-size:14px}}
+
+/* Lassie-style look (Pratibha, December 7, 2026): warm off-white, ink and orange; light serif headlines; DM Mono labels and figures */
+:root{--panel:rgba(227,221,207,.4);--pos:#2F7A4A}
+h1,h2,h3,.serif{font-weight:350}
+.hero h1{font-weight:350;letter-spacing:-.02em}
+.proof b,.close h2,.price .amt{font-weight:350;letter-spacing:-.02em}
+.kicker,.hero-copy > p.kicker,.feat .k,.cmp th,.tag,.wk,.min span{font-family:var(--mono);letter-spacing:.02em}
+.kicker,.hero-copy > p.kicker,.feat .k{font-size:12px;color:var(--ink-2);text-transform:uppercase}
+.feat.dark .k,.price .kicker{color:var(--accent)}
+.cmp td:last-child{background:#fff}
+.links a,.pform .ok a{color:var(--ink)}
+.btn:hover{background:#2A231E}
+/* floating menu, like Lassie: links in a white pill, orange call button */
+.nav{background:rgba(249,248,245,.82)}
+.nav nav{background:#fff;border:1px solid rgba(227,221,207,.9);border-radius:14px;padding:4px;gap:2px}
+.nav nav a{padding:8px 14px;border-radius:10px}
+.nav nav a:hover{background:var(--stone)}
+.nav .btn{background:var(--accent);color:var(--ink);border-radius:12px}
+.nav .btn:hover{background:#FF8A33}
+@media (max-width:640px){.nav nav{padding:3px}.nav nav a{padding:7px 10px}}
+/* the cash chart in warm neutrals, figures in mono */
+.bar{background:#D8D1C0;opacity:1}.bar.low{background:var(--accent)}
+.min span{color:#9A4A06}
+.mock-h b{font-family:var(--mono);font-weight:500;font-size:22px;letter-spacing:-.01em}
+/* mini cards: the small floating app cards used across the imagery */
+.mini{background:#fff;border-radius:12px;box-shadow:0 8px 28px rgba(18,12,8,.10);padding:10px 12px;display:flex;flex-direction:column;gap:7px;font-size:13px;line-height:1.3;color:var(--ink);min-width:0}
+.mini .mh{display:flex;align-items:center;gap:8px;font-weight:500}
+.mini .mh .t{flex:none;width:20px;height:20px;border-radius:6px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.mini .mh .t svg{width:12px;height:12px}
+.mini .mh i{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:12px;color:var(--ink-2);font-weight:400}
+.mini .row{display:flex;align-items:center;gap:8px;background:rgba(227,221,207,.25);border-radius:8px;padding:7px 9px}
+.mini .row em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:12px}
+.mini .ok{flex:none;width:16px;height:16px;border-radius:999px;background:var(--pos);display:flex;align-items:center;justify-content:center}
+.mini .ok svg{width:9px;height:9px}
+.mini .chip{align-self:flex-start;font-family:var(--mono);font-size:11px;letter-spacing:.02em;background:rgba(227,221,207,.45);border-radius:6px;padding:3px 7px;color:var(--ink)}
+.mini .chip.go{background:var(--ink);color:#fff}
+.mini .pos{color:var(--pos)}
+/* hero: the cash chart floating over a photo of an owner at work */
+.hero-pic{background:#2A231E;padding:150px clamp(16px,4vw,40px) 0;min-height:600px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.hero-pic > .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-1;border-radius:0;box-shadow:none;max-height:none}
+.hero-pic::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,12,8,0) 30%,rgba(18,12,8,.35) 100%)}
+.hero-pic .mock{margin-bottom:clamp(16px,3vw,28px);margin-left:auto;width:100%;max-width:430px}
+.hero-pic .float{position:absolute;z-index:2;width:220px}
+.hero-pic .f1{top:20px;left:20px;width:210px}
+.hero-pic .f2{top:62px;right:20px;width:200px}
+@media (max-width:640px){.hero-pic{min-height:0;padding-top:96px}.hero-pic .f2{display:none}.hero-pic .f1{width:236px;top:16px;left:16px}.hero-pic .tag{top:auto;bottom:12px}.hero-pic .mock{margin-bottom:48px}}
+/* proof: scattered photos and cards around the heading, like Lassie's big-number section */
+.scatter{position:relative}
+.scatter .sp{position:absolute;display:none;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(18,12,8,.08)}
+.scatter .sp img{width:100%;height:100%;object-fit:cover}
+.scatter .s1{left:24px;top:-20px;width:140px;height:170px}
+.scatter .s2{right:40px;top:-36px;width:150px;height:150px}
+.scatter .m1{position:absolute;display:none;left:-12px;top:132px;width:210px}
+.scatter .m2{position:absolute;display:none;right:-12px;top:104px;width:210px}
+@media (min-width:1180px){.scatter{padding:72px 0 88px}.scatter .sp,.scatter .m1,.scatter .m2{display:flex}}
+.proof div{border-radius:18px}
+/* how it works: stone panels with stacked app cards above each step */
+.steps li{padding:12px 12px 28px;gap:10px}
+.steps li::before{margin:16px 16px 0}
+.steps li h3,.steps li p{padding:0 16px}
+.svis{order:-1;position:relative;background:#EDECE1;border-radius:14px;aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:22px}
+.svis .mini{box-shadow:0 4px 16px rgba(18,12,8,.06)}
+.svis .ex{position:absolute;top:10px;right:10px;font-family:var(--mono);font-size:11px;color:var(--ink-2);background:rgba(255,255,255,.7);border-radius:999px;padding:2px 8px}
+.svis .bars{display:flex;align-items:flex-end;gap:4px;height:54px}
+.svis .bars span{flex:1;background:#D8D1C0;border-radius:3px 3px 0 0}
+.svis .bars span.low{background:var(--accent)}
+/* closing: a full photo, like Lassie's closing field of flowers */
+.close{position:relative;overflow:hidden;isolation:isolate;background:#2A231E;color:#fff;padding:clamp(72px,10vw,140px) 24px}
+.close > .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;z-index:-2}
+.close::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(18,12,8,.42)}
+.close .lead{color:rgba(255,255,255,.88)}
+.close .btn{background:#fff;color:var(--ink)}.close .btn:hover{background:var(--stone)}
 </style>
 </head>
 <body>
@@ -224,6 +297,9 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
         </div>
       </div>
       <div class="hero-pic">
+        <img class="photo" src="/img/photo-checkout.webp" alt="A shop owner at her counter as a customer pays by card" fetchpriority="high">
+        <div class="mini float f1" aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Books synced<i>6:02 AM</i></div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>QuickBooks</span><em>Read-only</em></div></div>
+        <div class="mini float f2" aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Late invoice</div><div class="row"><span>Reminder drafted</span></div><span class="chip go">Review &amp; send</span></div>
         <span class="tag">Example business</span>
         <div class="mock" role="img" aria-label="Example business: bank balance for the next 3 months, dipping to $22,000 in 6 weeks, below a $30,000 minimum, then back up to $102,000">
           <div class="mock-h"><span>Your bank balance, next 3 months</span><b>$96K today</b></div>
@@ -237,9 +313,15 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
 
   <section id="wins" aria-labelledby="wins-h">
     <div class="wrap">
-      <div class="center">
-        <p class="kicker">What owners found with Tilo</p>
-        <h2 id="wins-h">Real money, sized in dollars.</h2>
+      <div class="scatter">
+        <div class="sp s1" aria-hidden="true"><img src="/img/photo-farm.webp" alt="" loading="lazy"></div>
+        <div class="sp s2" aria-hidden="true"><img src="/img/photo-bakery.webp" alt="" loading="lazy"></div>
+        <div class="mini m1" aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Checking today’s cash</div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Bank balance</span></div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Bills due this week</span></div></div>
+        <div class="mini m2" aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Late invoices</div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Flagged by Tilo</span></div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Reminders ready</span></div></div>
+        <div class="center">
+          <p class="kicker">What owners found with Tilo</p>
+          <h2 id="wins-h">Real money, sized in dollars.</h2>
+        </div>
       </div>
       <div class="proof">
         <div><b>$152,000</b><span>collected by chasing the overdue invoices Tilo flagged</span></div>
@@ -256,9 +338,9 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
         <h2 id="how-h">From first call to clear numbers.</h2>
       </div>
       <ol class="steps">
-        <li><h3>Book a call</h3><p>30 minutes. Tell us about your business and your cash, and we'll show you what Tilo would look at for you.</p></li>
-        <li><h3>Connect your books</h3><p>QuickBooks or Xero, a spreadsheet, or 10 quick questions. Tilo only reads; nothing in your books changes.</p></li>
-        <li><h3>Know what to do next</h3><p>Your bank balance for the next 3 months, every issue with a dollar figure, and a plain answer to any question about your numbers.</p></li>
+        <li><div class="svis" aria-hidden="true"><div class="mini " aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Tilo Discovery Call<i>30 min</i></div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Tue · 10:30 AM</span></div><span class="chip">Booked</span></div></div><h3>Book a call</h3><p>30 minutes. Tell us about your business and your cash, and we'll show you what Tilo would look at for you.</p></li>
+        <li><div class="svis" aria-hidden="true"><div class="mini " aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Your books</div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>QuickBooks Online</span><em>Connected</em></div><div class="row"><span>Xero</span><em>Connect</em></div><span class="chip">Read-only</span></div></div><h3>Connect your books</h3><p>QuickBooks or Xero, a spreadsheet, or 10 quick questions. Tilo only reads; nothing in your books changes.</p></li>
+        <li><div class="svis" aria-hidden="true"><span class="ex">Example</span><div class="mini"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Bank balance, next 3 months</div><div class="bars"><span style="height:88%"></span><span style="height:80%"></span><span style="height:67%"></span><span style="height:55%"></span><span style="height:44%"></span><span class="low" style="height:28%"></span><span style="height:46%"></span><span style="height:63%"></span><span style="height:78%"></span><span style="height:92%"></span></div></div><div class="mini " aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Issue found</div><div class="row"><span>Duplicate payment</span><em><span class="pos">$4,180</span></em></div></div></div><h3>Know what to do next</h3><p>Your bank balance for the next 3 months, every issue with a dollar figure, and a plain answer to any question about your numbers.</p></li>
       </ol>
     </div>
   </section>
@@ -364,6 +446,7 @@ footer .disc{flex-basis:100%;font-size:13px;margin:0}
 
   <div class="wrap">
     <div class="close center" style="max-width:none">
+      <img class="photo" src="/img/photo-storefront.webp" alt="" loading="lazy">
       <h2>Ready to stop guessing about cash?</h2>
       <p class="lead">30 minutes, no cost, no obligation.</p>
       <a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="close">Book a free call</a>

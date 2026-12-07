@@ -17,10 +17,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0TMEK057R3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0TMEK057R3');</script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
 <style>
-:root{--paper:#F9F8F5;--sheet:#FFFFFF;--rule:#E3DDCF;--ink:#120C08;--ink-2:#666666;--green:#120C08;--green-soft:#F3F0E9;--on-green:#FFFFFF;
---display:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{--paper:#F9F8F5;--sheet:#FFFFFF;--rule:#E3DDCF;--ink:#120C08;--ink-2:#666666;--green:#120C08;--green-soft:#EDECE1;--on-green:#FFFFFF;
+--display:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
 *{box-sizing:border-box}
 :root{color-scheme:light}
 [hidden]{display:none!important}
@@ -60,7 +60,7 @@ footer a{color:var(--ink-2)}
 :focus-visible{outline:2px solid var(--green);outline-offset:3px}
 
 /* New branding (matches the homepage): serif headlines, 12px buttons */
-h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:350;letter-spacing:-.02em}
 .btn{border-radius:12px}
 .news{margin-top:24px;background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:24px clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:center}
 @media (max-width:760px){.news{grid-template-columns:1fr}}
@@ -70,6 +70,14 @@ h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.02
 .news-go{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center}
 .news .sample{font-family:var(--display);font-weight:700;font-size:15px}
 .news .fine{flex-basis:100%;font-family:var(--display);font-size:13px}
+
+/* Lassie-style menu (Pratibha, December 7, 2026): spaced links, orange call button */
+.hnav{display:flex;align-items:center;gap:4px}
+.hnav a.l{display:inline-flex;font-size:15px;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:10px;white-space:nowrap}
+.hnav a.l:hover{background:#EDECE1}
+.hnav .btn.book-call{margin-left:8px}
+header .btn.book-call{background:#FF740A;color:#120C08}
+@media (max-width:640px){.hnav a.hiw{display:none}}
 </style>
 <style>header .hnav{display:flex;align-items:center;gap:18px}header .hnav a.l{font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}@media (max-width:520px){header .hnav{gap:12px}header .hnav a.hiw{display:none}}</style>
 </head>
