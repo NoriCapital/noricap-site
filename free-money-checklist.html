@@ -86,9 +86,10 @@ h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.02
 .note{font-size:15px;color:var(--ink-2)}
 @media print{header .btn,.cta,.news,.noprint{display:none!important}body{font-size:15px}.item{border-color:#ccc}}
 </style>
+<style>header .hnav{display:flex;align-items:center;gap:18px}header .hnav a.l{font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}@media (max-width:520px){header .hnav{gap:12px}header .hnav a.hiw{display:none}}</style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="5" fill="var(--green)"/><path d="M7.5 8h11M13 8v11" fill="none" stroke="var(--on-green)" stroke-width="2.4" stroke-linejoin="round"/></svg> <span style="font-family:var(--body);font-weight:600;font-size:25px;letter-spacing:-.02em">tilo<span style="color:var(--green)">.</span></span></a><a class="btn" href="https://app.heytilo.ai/signup">Get your AI CFO</a></div></header>
+<header><div class="wrap"><a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="5" fill="var(--green)"/><path d="M7.5 8h11M13 8v11" fill="none" stroke="var(--on-green)" stroke-width="2.4" stroke-linejoin="round"/></svg> <span style="font-family:var(--body);font-weight:600;font-size:25px;letter-spacing:-.02em">tilo<span style="color:var(--green)">.</span></span></a><nav class="hnav" aria-label="Main"><a class="l hiw" href="/how-it-works.html">How it works</a><a class="l" href="https://app.heytilo.ai/login">Sign in</a><a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="free-money-checklist-nav">Book a call</a></nav></div></header>
 <main><div class="wrap">
 <p class="label">Checklist · Checked November 20, 2026</p>
 <h1>The free money checklist for small businesses</h1>
@@ -140,7 +141,7 @@ h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.02
 <h2>Watch list</h2><p>Programs that are paused or changing. We cover them in the newsletter when they reopen.</p>
 <div class="item watch"><h3>Hiring credit (WOTC): lapsed for 2026 hires</h3><p style="margin:0;font-size:17px">The Work Opportunity Tax Credit (up to $2,400 for most hires, more for some veterans) only covers people who started work by December 31, 2025. Bills in Congress (H.R. 6231 and S. 3265) would bring it back through 2030, retroactive to January 1, 2026, but nothing has passed. If it does, ask your payroll provider how to file for 2026 hires.</p><p class="src">Source: <a href="https://federaltaxcredits.org/wotc-status-2026/" rel="noopener" target="_blank">WOTC status tracker</a></p></div>
 <div class="item watch"><h3>USDA rural energy grants (REAP): new rules, no window yet</h3><p style="margin:0;font-size:17px">A rule effective October 16, 2026 says rural small businesses must finish and run a project before applying, with 12 months of energy data before and after. USDA will announce application windows later.</p><p class="src">Source: <a href="https://www.federalregister.gov/documents/2026/10/01/2026-20178/unleashing-american-energy-and-economic-prosperity-rural-energy-for-america-program-reap" rel="noopener" target="_blank">Federal Register: REAP rule, Oct 1, 2026</a></p></div>
-<div class="cta"><h2>Know your numbers before you apply.</h2><p>Grant and credit applications ask for payroll, revenue and costs. Tilo reads QuickBooks or Xero and shows your cash, costs and borrowing power in plain dollars. 7-day free trial, then $799 a month.</p><a class="btn" href="https://app.heytilo.ai/signup">Try Tilo free</a></div>
+<div class="cta"><h2>Want Tilo to watch your cash?</h2><p>Tilo connects to QuickBooks or Xero, checks your money every day, and warns you weeks before cash runs short. Book a free 30-minute call and we'll show you what it would look at for your business.</p><a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="free-money-checklist-cta">Book a free call</a></div>
 <section class="news" aria-label="Tilo newsletter">
   <div><p class="eyebrow">Free newsletter · Tilo</p><h3>New programs open every week.</h3><p>Tilo sends one free-money find every weekday: how much, who qualifies and the deadline. About five minutes.</p></div>
   <div class="news-go">
@@ -150,5 +151,19 @@ h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.02
 </section>
 </div></main>
 <footer><div class="wrap"><span><b style="font-family:var(--display);color:var(--ink)">tilo<span style="color:var(--green)">.</span></b> · New York · <a href="mailto:hello@heytilo.ai">hello@heytilo.ai</a></span><nav aria-label="Footer"><a href="/">Home</a><a href="/guides/">Guides</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav><p style="flex-basis:100%;margin:0;font-size:12.5px">QuickBooks is a registered trademark of Intuit Inc. Xero is a trademark of Xero Limited. Stripe is a trademark of Stripe, Inc. Tilo is not affiliated with or endorsed by Intuit, Xero or Stripe.</p></div></footer>
+<link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+// "Book a call" opens the Calendly popup (Tilo Discovery Call, 30 min); without the script the link opens Calendly.
+document.querySelectorAll('a.book-call').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var where=a.getAttribute('data-where')||'';
+    if(window.gtag) gtag('event','book_call_click',{location:where});
+    if(!window.Calendly) return;
+    e.preventDefault();
+    Calendly.initPopupWidget({url:a.href+'?hide_gdpr_banner=1&utm_source=heytilo-'+encodeURIComponent(location.pathname.replace(/^\/|\.html$/g,'').replace(/\//g,'-')||'home')+'&utm_medium='+encodeURIComponent(where)});
+  });
+});
+</script>
 </body>
 </html>
