@@ -30,7 +30,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] Export financing: SBA export loans and EXIM working capital (2026-12-02, https://heytilo.ai/guides/export-financing-sba-exim.html)
 - [x] SBIR and STTR: federal R&D funding for small businesses (2026-12-03, https://heytilo.ai/guides/sbir-sttr-funding.html)
 - [x] Small business grants that actually exist (federal, state, local) and how to avoid grant scams (2026-12-04, https://heytilo.ai/guides/small-business-grants.html)
-- [ ] SBA disaster loans (EIDL): when they're available and how to apply
+- [x] SBA disaster loans (EIDL): when they're available and how to apply (2026-12-07, https://heytilo.ai/guides/sba-disaster-loans-eidl.html)
 
 ### State (one guide per state: state loan programs, SSBCI, state-backed lenders and grants)
 - [ ] Small business loans in California: state programs (IBank and others)
