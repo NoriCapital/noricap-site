@@ -272,6 +272,33 @@ h1,h2,h3,.serif{font-weight:350}
 .close::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(18,12,8,.42)}
 .close .lead{color:rgba(255,255,255,.88)}
 .close .btn{background:#fff;color:var(--ink)}.close .btn:hover{background:var(--stone)}
+
+/* Hero like Lassie's (December 7, 2026): full-width photo, centred white headline; the chart sits in a calm panel below */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:0;min-height:min(84vh,760px);display:flex;align-items:center;color:#fff}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,12,8,.30) 0%,rgba(18,12,8,.42) 45%,rgba(18,12,8,.62) 100%)}
+.hero .wrap{width:100%;justify-content:center;padding-top:96px;padding-bottom:88px}
+.hero-copy{flex:0 1 860px;align-items:center;text-align:center;gap:22px}
+.hero h1{color:#fff;font-size:clamp(46px,6.6vw,88px);line-height:1;letter-spacing:-.02em}
+.hero h1 em{font-style:italic}
+.hero-copy > p{color:rgba(255,255,255,.9);margin:0 auto;max-width:620px}
+.hero-copy > p b{color:#fff}
+.hero-copy > p.kicker{color:rgba(255,255,255,.82)}
+.hero .cta{align-items:center;margin-top:6px}
+.hero .cta .btn{background:#fff;color:var(--ink)}
+.hero .cta .btn:hover{background:var(--stone)}
+.hero .cta .fine{color:rgba(255,255,255,.8)}
+.hero .cta .alt{color:rgba(255,255,255,.85)}
+.hero .cta .alt a{color:#fff}
+.showcase{padding-top:88px}
+.showcase .hero-pic{background:#EDECE1;border-radius:24px;min-height:0;padding:72px 24px;display:flex;align-items:center;justify-content:center}
+.showcase .hero-pic::after{display:none}
+.showcase .hero-pic .mock{width:100%;max-width:540px;margin:0}
+.showcase .hero-pic .float{width:220px}
+.showcase .hero-pic .f1{top:auto;left:5%;bottom:28%}
+.showcase .hero-pic .f2{top:24%;right:5%;width:220px}
+@media (max-width:1100px){.showcase .hero-pic .float{display:none}}
+@media (max-width:640px){.hero{min-height:0}.hero .wrap{padding-top:72px;padding-bottom:64px}.hero .cta .btn{width:100%}.showcase{padding-top:56px}.showcase .hero-pic{padding:48px 12px 40px}.showcase .hero-pic .mock{margin:0}}
 </style>
 </head>
 <body>
@@ -286,10 +313,11 @@ h1,h2,h3,.serif{font-weight:350}
 
 <main id="top">
   <div class="hero">
+    <img class="hero-bg" src="/img/photo-checkout.webp" alt="A shop owner at her counter as a customer pays by card" fetchpriority="high">
     <div class="wrap">
       <div class="hero-copy">
         <p class="kicker">Your always-on cash monitor</p>
-        <h1>Your cash,<br>watched every&nbsp;day.</h1>
+        <h1>Your cash,<br><em>watched every&nbsp;day.</em></h1>
         <p>Tilo connects to <b>QuickBooks or Xero</b>, checks your money every day, and warns you weeks before cash runs short.</p>
         <div class="cta">
           <a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="hero">Book a free 30-minute call</a>
@@ -297,8 +325,12 @@ h1,h2,h3,.serif{font-weight:350}
           <p class="alt">Not ready to talk? <a class="nl-link" href="https://news.heytilo.ai/subscribe?utm_source=heytilo.ai&amp;utm_medium=hero&amp;utm_campaign=home">Get the free weekday newsletter</a>: money you can find and save, in 3 minutes.</p>
         </div>
       </div>
+    </div>
+  </div>
+
+  <div class="showcase">
+    <div class="wrap">
       <div class="hero-pic">
-        <img class="photo" src="/img/photo-checkout.webp" alt="A shop owner at her counter as a customer pays by card" fetchpriority="high">
         <div class="mini float f1" aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Books synced<i>6:02 AM</i></div><div class="row"><span class="ok"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2L8 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>QuickBooks</span><em>Read-only</em></div></div>
         <div class="mini float f2" aria-hidden="true"><div class="mh"><span class="t"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M7.5 8h11M13 8v11" fill="none" stroke="#F9F8F5" stroke-width="3" stroke-linejoin="round"/></svg></span>Late invoice</div><div class="row"><span>Reminder drafted</span></div><span class="chip go">Review &amp; send</span></div>
         <span class="tag">Example business</span>
