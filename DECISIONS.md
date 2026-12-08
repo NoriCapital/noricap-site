@@ -6,6 +6,7 @@ Business decisions that change what customers see or pay: pricing, plans, brand,
 
 | Date | Who | Decision | Where it shows |
 |---|---|---|---|
+| 2026-12-08 | Pratibha | Homepage: new "Free calculators" section above the free cash planner, linking the three calculators (How much can I borrow?, Loan payment and coverage, Cash runway) | Site |
 | 2026-12-08 | Pratibha | Homepage: removed the "How it works" section ("From first call to clear numbers.") and the "Your books stay yours" section ("Read-only, private, and built by a finance pro."). The How it works page and the FAQ still cover both | Site |
 | 2026-12-07 | Pratibha | Homepage: new "What we do" section above "Real money, sized in dollars.", listing four services in plain words: bookkeeping, collecting what you're owed, managing your cash, and connecting you with lenders and investors (introductions only; Tilo is not a lender and never promises funding) | Site |
 | 2026-12-07 | Pratibha | Homepage headline changed from Philip's "Your cash, watched every day." to "The finance team / you never had time to hire." (second line italic). Browser titles and share titles on the homepage and How it works now use it (the share title had still said "The AI CFO for small business owners") | Site |
