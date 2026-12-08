@@ -33,7 +33,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] SBA disaster loans (EIDL): when they're available and how to apply (2026-12-07, https://heytilo.ai/guides/sba-disaster-loans-eidl.html)
 
 ### State (one guide per state: state loan programs, SSBCI, state-backed lenders and grants)
-- [ ] Small business loans in California: state programs (IBank and others)
+- [x] Small business loans in California: state programs (IBank and others) (2026-12-08, https://heytilo.ai/guides/california-small-business-loans.html)
 - [ ] Small business loans in Texas: state programs
 - [ ] Small business loans in Florida: state programs
 - [ ] Small business loans in New York: state programs
