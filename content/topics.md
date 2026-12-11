@@ -36,7 +36,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] Small business loans in California: state programs (IBank and others) (2026-12-08, https://heytilo.ai/guides/california-small-business-loans.html)
 - [x] Small business loans in Texas: state programs (2026-12-09, https://heytilo.ai/guides/texas-small-business-loans.html)
 - [x] Small business loans in Florida: state programs (2026-12-10, https://heytilo.ai/guides/florida-small-business-loans.html)
-- [ ] Small business loans in New York: state programs
+- [x] Small business loans in New York: state programs (2026-12-11, https://heytilo.ai/guides/new-york-small-business-loans.html)
 - [ ] Small business loans in Illinois: state programs
 - [ ] Small business loans in Pennsylvania: state programs
 - [ ] Small business loans in Ohio: state programs
