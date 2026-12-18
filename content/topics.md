@@ -42,7 +42,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] Small business loans in Ohio: state programs (2026-12-15, https://heytilo.ai/guides/ohio-small-business-loans.html)
 - [x] Small business loans in Georgia: state programs (2026-12-16, https://heytilo.ai/guides/georgia-small-business-loans.html)
 - [x] Small business loans in North Carolina: state programs (2026-12-17, https://heytilo.ai/guides/north-carolina-small-business-loans.html)
-- [ ] Small business loans in Michigan: state programs
+- [x] Small business loans in Michigan: state programs (2026-12-18, https://heytilo.ai/guides/michigan-small-business-loans.html)
 - [ ] Small business loans in New Jersey: state programs
 - [ ] Small business loans in Tennessee: state programs
 - [ ] Small business loans in Washington: state programs
