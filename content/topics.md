@@ -47,7 +47,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] Small business loans in Tennessee: state programs (2026-12-22, https://heytilo.ai/guides/tennessee-small-business-loans.html)
 - [x] Small business loans in Washington: state programs (2026-12-23, https://heytilo.ai/guides/washington-small-business-loans.html)
 - [x] Small business loans in Virginia: state programs (2026-12-24, https://heytilo.ai/guides/virginia-small-business-loans.html)
-- [ ] Small business loans in Arizona: state programs
+- [x] Small business loans in Arizona: state programs (2026-12-25, https://heytilo.ai/guides/arizona-small-business-loans.html)
 - [ ] Small business loans in Massachusetts: state programs
 - [ ] Small business loans in Colorado: state programs
 
