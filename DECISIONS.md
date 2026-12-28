@@ -6,6 +6,7 @@ Business decisions that change what customers see or pay: pricing, plans, brand,
 
 | Date | Who | Decision | Where it shows |
 |---|---|---|---|
+| 2026-12-28 | Philip | heytilo.ai homepage is now the Tilo newsletter (like latestly.ai): every subscribe button and a once-per-visitor, closable popup go to news.heytilo.ai/cash-planner so sign-ups run Beehiiv's recommendation flow (paid recommendations earn per reader). The Dec 6 app homepage moved to /app.html (reverses "keep the Dec 6 homepage"). No fake timers, pre-ticked boxes or reader counts | Site |
 | 2026-12-27 | Pratibha | Newsletter site homepage draft: hero rebuilt like superhuman.ai (light background, centered headline, sign-up and recent finds, a "Read a sample issue first" link to the Boston grant issue, then a phone showing that real issue); replaces the owner-photo hero. Free toolkit row (cash planner, calculators, guides) added before the FAQ | Site |
 | 2026-12-27 | Pratibha | Newsletter site homepage draft: removed the "Honest" card ("We don't earn commissions on what we list..."), since Tilo plans to earn commissions. Issues that do earn one must not carry the "Tilo doesn't earn commissions" footer line | Site |
 | 2026-12-27 | Pratibha | Newsletter site (news.heytilo.ai) homepage draft restyled like lassie.ai: owner photo behind the hero, and recent issues as white cards with the cover on top; covers for the six latest issues remade with an owner photo behind the dollar figure (`make-cover.js ... photo <name>`) | Site |

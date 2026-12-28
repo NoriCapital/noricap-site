@@ -40,3 +40,5 @@ http://www.noricap.com/*     https://heytilo.ai/:splat    301!
 /README.md    /404.html    404!
 /content/*    /404.html    404!
 /tools/*    /404.html    404!
+/app    /app.html    301
+/tilo-app    /app.html    301
