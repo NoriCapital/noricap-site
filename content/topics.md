@@ -49,7 +49,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] Small business loans in Virginia: state programs (2026-12-24, https://heytilo.ai/guides/virginia-small-business-loans.html)
 - [x] Small business loans in Arizona: state programs (2026-12-25, https://heytilo.ai/guides/arizona-small-business-loans.html)
 - [x] Small business loans in Massachusetts: state programs (2026-12-28, https://heytilo.ai/guides/massachusetts-small-business-loans.html)
-- [ ] Small business loans in Colorado: state programs
+- [x] Small business loans in Colorado: state programs (2026-12-29, https://heytilo.ai/guides/colorado-small-business-loans.html)
 
 ### Local (one guide per city: city, county and local nonprofit loan funds)
 - [ ] Small business loans in New York City
