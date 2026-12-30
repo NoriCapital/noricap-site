@@ -52,7 +52,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 - [x] Small business loans in Colorado: state programs (2026-12-29, https://heytilo.ai/guides/colorado-small-business-loans.html)
 
 ### Local (one guide per city: city, county and local nonprofit loan funds)
-- [ ] Small business loans in New York City
+- [x] Small business loans in New York City (2026-12-30, https://heytilo.ai/guides/new-york-city-small-business-loans.html)
 - [ ] Small business loans in Los Angeles
 - [ ] Small business loans in Chicago
 - [ ] Small business loans in Houston
