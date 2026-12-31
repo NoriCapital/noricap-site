@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merchant Cash Advance Cost Calculator · Tilo</title>
+<meta name="description" content="Free merchant cash advance calculator: turn a factor rate into total payback, daily payment and an estimated APR, and compare it with a bank or SBA loan.">
+<meta property="og:title" content="Merchant Cash Advance Cost Calculator · Tilo">
+<meta property="og:description" content="Free merchant cash advance calculator: turn a factor rate into total payback, daily payment and an estimated APR, and compare it with a bank or SBA loan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://heytilo.ai/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://heytilo.ai/calculators/merchant-cash-advance.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='5' fill='%23120C08'/%3E%3Cpath d='M7.5 8h11M13 8v11' fill='none' stroke='%23F9F8F5' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0TMEK057R3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0TMEK057R3');</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#F9F8F5;--sheet:#FFFFFF;--rule:#E3DDCF;--ink:#120C08;--ink-2:#666666;--green:#120C08;--green-soft:#EDECE1;--sage:#D8D1C0;--red:#B0362C;--amber:#9A6510;--on-green:#FFFFFF;
+--display:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.narrow{max-width:780px}
+header.top{border-bottom:1px solid var(--rule);background:var(--paper)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand span{font-family:var(--body);font-weight:600;font-size:25px;letter-spacing:-.02em}
+.brand i{font-style:normal;color:var(--green)}
+.navr{display:flex;align-items:center;gap:18px}
+.navr a.l{font-family:var(--display);font-size:15px;color:var(--ink-2);text-decoration:none;white-space:nowrap}
+.navr a.l:hover{color:var(--ink)}
+@media (max-width:720px){.navr a.l{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:15.5px;border-radius:999px;padding:12px 20px;text-decoration:none;background:var(--green);color:var(--on-green);border:0;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--rule)}
+main{padding-block:48px 72px}
+.crumb{font-family:var(--mono);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2)}
+.crumb a{color:var(--green);text-decoration:none}
+h1,h2,h3{text-wrap:balance;margin:0}
+h1{font-family:var(--body);font-weight:500;font-size:clamp(38px,5.6vw,62px);line-height:1.03;letter-spacing:-.03em;margin:12px 0 16px}
+h2{font-family:var(--body);font-weight:500;font-size:clamp(28px,3.4vw,38px);line-height:1.1;letter-spacing:-.02em;margin:52px 0 14px}
+h3{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.01em;margin:26px 0 6px}
+p{margin:0 0 14px}
+.lede{font-size:21px;color:var(--ink-2);max-width:40em}
+a{color:var(--green)}
+ul.plain{padding-left:22px}ul.plain li{margin:6px 0}
+.muted{color:var(--ink-2)}
+.small{font-family:var(--display);font-size:14px;color:var(--ink-2)}
+/* Calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px;align-items:start}
+@media (max-width:860px){.calc{grid-template-columns:1fr}}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:20px;padding:24px;display:grid;gap:14px;min-width:0}
+.field{display:grid;gap:6px;align-content:start}
+.field label{font-family:var(--display);font-weight:700;font-size:15px}
+.field .hint{font-family:var(--display);font-size:13px;color:var(--ink-2)}
+.inp{display:flex;align-items:center;border:1px solid var(--rule);border-radius:10px;background:var(--paper);overflow:hidden}
+.inp span{font-family:var(--mono);font-size:15px;color:var(--ink-2);padding:0 10px}
+.inp input,.inp select{flex:1;min-width:0;border:0;background:transparent;font-family:var(--mono);font-size:17px;padding:12px 12px 12px 4px;color:var(--ink)}
+.inp select{padding-left:12px;font-family:var(--display);font-size:16px}
+.inp:focus-within{outline:2px solid var(--green);outline-offset:1px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:480px){.row2{grid-template-columns:1fr}}
+.result{background:var(--ink);color:var(--on-green);border:0}
+.result .big{font-family:var(--mono);font-size:clamp(34px,5vw,46px);font-weight:500;line-height:1.05;letter-spacing:-.02em}
+.result .lab{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8FD3EA}
+.result dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;margin:6px 0 0;font-family:var(--display);font-size:15.5px}
+.result dt{color:#D8D1C0}.result dd{margin:0;font-family:var(--mono);text-align:right}
+.verdict{border-radius:12px;padding:12px 14px;font-family:var(--display);font-size:15.5px;line-height:1.45;background:#2A231E}
+.verdict.good{background:#473D37}.verdict.warn{background:#6B4A12}.verdict.bad{background:#7A1F17}
+.result .note{font-family:var(--display);font-size:13px;color:#B9B2A6;margin:0}
+.result a{color:var(--on-green)}
+/* Tables */
+.tw{overflow-x:auto;border:1px solid var(--rule);border-radius:16px;background:var(--sheet);margin-top:18px}
+table.cmp{width:100%;min-width:620px;border-collapse:collapse;font-family:var(--display);font-size:15px}
+.cmp th,.cmp td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{background:var(--paper);font-size:15.5px}
+.cmp thead th.us{background:var(--green);color:var(--on-green)}
+.cmp tbody th{font-weight:500;color:var(--ink-2);width:24%}
+.cmp td.us{background:var(--green-soft);color:var(--ink);font-weight:600}
+.cmp td{color:var(--ink-2)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.box{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:20px 22px}
+.box h3{margin-top:0}
+.box ul{margin:8px 0 0;padding-left:20px}.box li{margin:6px 0;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}
+.card{display:grid;gap:8px;align-content:start;background:var(--sheet);border:1px solid var(--rule);border-radius:18px;padding:22px;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--green)}
+.card .k{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.card h3{margin:0}
+.card p{margin:0;color:var(--ink-2);font-size:16.5px}
+.sources{font-family:var(--display);font-size:13.5px;color:var(--ink-2);border-top:1px solid var(--rule);margin-top:44px;padding-top:16px}
+.sources ol{padding-left:20px;margin:6px 0 0}.sources li{margin:4px 0}
+/* CTA and newsletter */
+.cta{margin-top:48px;background:var(--green);color:var(--on-green);border-radius:24px;padding:32px clamp(20px,4vw,40px);display:grid;gap:12px}
+.cta h2{margin:0;color:var(--on-green)}
+.cta p{margin:0;color:#E6E3D6}
+.cta .btn{background:var(--paper);color:var(--ink);justify-self:start}
+.news{margin-top:24px;background:var(--sheet);border:1px solid var(--rule);border-radius:20px;padding:24px clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center}
+@media (max-width:760px){.news{grid-template-columns:1fr}}
+.news h3{margin:4px 0 6px;font-family:var(--body);font-weight:500;font-size:26px;letter-spacing:-.01em}
+.news p{margin:0;color:var(--ink-2);font-size:17px}
+.news form,.news-go{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center}
+.news .sample{font-family:var(--display);font-weight:700;font-size:15.5px}
+.news input[type=email]{flex:1 1 200px;min-width:0;font-family:var(--display);font-size:15.5px;padding:12px 14px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}
+.news .msg,.news .fine{flex-basis:100%;margin:0;font-family:var(--display);font-size:13.5px;color:var(--ink-2)}
+.news .msg{color:var(--green);font-size:14.5px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.pform{display:grid;gap:12px;background:var(--sheet);border:1px solid var(--rule);border-radius:20px;padding:24px}
+.pform input,.pform select{font-family:var(--display);font-size:15.5px;padding:12px 14px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);width:100%;min-width:0}
+.pform .ok{font-family:var(--display);color:var(--green)}
+.sr{position:absolute;left:-9999px}
+footer{border-top:1px solid var(--rule);padding-block:32px 48px;font-family:var(--display);font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--ink-2);text-decoration:none}
+footer .disc{flex-basis:100%;font-size:12.5px;margin:0}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.wide-cmp table.cmp{min-width:1200px}
+.wide-cmp .cmp tbody th{width:13%}
+.wide-cmp .cmp tbody th{position:sticky;left:0;z-index:1;background:var(--sheet);box-shadow:1px 0 0 var(--rule)}
+.wide-cmp .cmp thead th:first-child{position:sticky;left:0;z-index:2}
+
+/* New branding (matches the homepage): serif headlines, 12px buttons */
+h1,h2{font-family:"Newsreader",Georgia,serif;font-weight:350;letter-spacing:-.02em}
+.btn{border-radius:12px}
+
+/* Lassie-style menu (Pratibha, December 7, 2026): spaced links, orange call button */
+.hnav{display:flex;align-items:center;gap:4px}
+.hnav a.l{display:inline-flex;font-size:15px;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:10px;white-space:nowrap}
+.hnav a.l:hover{background:#EDECE1}
+.hnav .btn.book-call{margin-left:8px}
+header .btn.book-call{background:#FF740A;color:#120C08}
+@media (max-width:640px){.hnav a.hiw{display:none}}
+</style>
+
+<style>header .hnav{display:flex;align-items:center;gap:18px}header .hnav a.l{font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}@media (max-width:520px){header .hnav{gap:12px}header .hnav a.hiw{display:none}}header .hnav.navr a.l:not(.hiw){display:inline}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="tilo home"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="5" fill="var(--green)"/><path d="M7.5 8h11M13 8v11" fill="none" stroke="var(--on-green)" stroke-width="2.4" stroke-linejoin="round"/></svg><span>tilo<i>.</i></span></a>
+<nav class="hnav navr" aria-label="Main"><a class="l hiw" href="/how-it-works.html">How it works</a><a class="l hiw nl-link" href="https://news.heytilo.ai/archive?utm_source=heytilo.ai&amp;utm_medium=nav&amp;utm_campaign=calculators-mca">Free newsletter</a><a class="l" href="https://app.heytilo.ai/login">Sign in</a><a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="calculators-mca-nav">Book a call</a></nav></div></header>
+<main><div class="wrap narrow">
+<p class="crumb"><a href="/calculators/">Free tools</a> · Calculator</p>
+<h1>See what a merchant cash advance really costs.</h1>
+<p class="lede">Enter the offer you got. See the total you'd pay back, the daily payment and an estimated yearly rate (APR), next to what the same money costs as a bank or SBA loan.</p>
+</div>
+<div class="wrap"><div class="calc">
+  <div class="panel">
+    <h3 style="margin:0">The advance offer</h3>
+    <div class="field"><label for="amt">Advance amount</label><div class="inp"><span>$</span><input id="amt" type="text" inputmode="decimal" value="50,000" autocomplete="off"></div></div>
+    <div class="row2"><div class="field"><label for="factor">Factor rate</label><div class="inp"><input id="factor" type="text" inputmode="decimal" value="1.35" autocomplete="off"><span>x</span></div><span class="hint">E.g. 1.35 means you pay back $1.35 for every $1.</span></div>
+    <div class="field"><label for="fee">Upfront fees</label><div class="inp"><input id="fee" type="text" inputmode="decimal" value="0" autocomplete="off"><span>% of advance</span></div><span class="hint">Origination or set-up fees taken out of what you receive.</span></div></div>
+    <div class="row2"><div class="field"><label for="months">Expected payback time</label><div class="inp"><input id="months" type="text" inputmode="decimal" value="9" autocomplete="off"><span>months</span></div></div>
+    <div class="field"><label for="freq">Payments</label><div class="inp"><select id="freq"><option value="252">Daily (business days)</option><option value="52">Weekly</option></select></div></div></div>
+    <h3 style="margin:8px 0 0">Compare with a loan</h3>
+    <div class="row2"><div class="field"><label for="lrate">Loan interest rate</label><div class="inp"><input id="lrate" type="text" inputmode="decimal" value="10" autocomplete="off"><span>% a year</span></div></div>
+    <div class="field"><label for="lterm">Loan term</label><div class="inp"><input id="lterm" type="text" inputmode="decimal" value="2" autocomplete="off"><span>years</span></div></div></div>
+  </div>
+  <div class="panel result" aria-live="polite">
+    <span class="lab">Estimated APR</span>
+    <div class="big" id="o_apr">—</div>
+    <dl>
+      <dt>Total you pay back</dt><dd id="o_pay">—</dd>
+      <dt>Cost of the advance</dt><dd id="o_cost">—</dd>
+      <dt>Each payment</dt><dd id="o_each">—</dd>
+      <dt>Cost of the same money as a loan</dt><dd id="o_loan">—</dd>
+      <dt>Extra you'd pay with the advance</dt><dd id="o_diff">—</dd>
+    </dl>
+    <div class="verdict" id="o_verdict">Enter the offer.</div>
+    <p class="note">Estimate only. It assumes equal payments over the payback time you enter; a holdback tied to sales can make the real time shorter or longer, which changes the APR. In New York and California, many providers must show you an estimated APR before you sign: ask for it.</p>
+  </div>
+</div></div>
+<div class="wrap narrow">
+<h2>Why a factor rate looks cheaper than it is</h2>
+<p>A merchant cash advance gives you cash now in exchange for a share of your future sales. Instead of an interest rate, it's priced with a factor rate. Published guides put typical factor rates at <b>1.1 to 1.5</b>, meaning you repay $1.10 to $1.50 for every dollar.<sup>1</sup></p>
+<p>A factor rate of 1.35 sounds like 35%. It isn't, for two reasons. You repay in months, not years, so the cost is packed into a short time. And payments start the next business day, so you only have the full amount for a moment. That's why the yearly rate is so much higher.</p>
+<p>The Federal Reserve found the same thing when it reviewed online lenders' websites: one advertised a <b>1.15 factor rate</b> on a $50,000 advance, which with its fees and daily payments over six months worked out to an estimated <b>70% APR</b> that the site didn't disclose.<sup>2</sup></p>
+<h3>Worked example (an example, not a real offer)</h3>
+<p>A $50,000 advance at a 1.35 factor rate, repaid in daily payments over 9 months: you pay back <b>$67,500</b>, a cost of <b>$17,500</b>, at about <b>$357 every business day</b>. That's an estimated APR of about <b>84%</b>. The same $50,000 as a 2-year loan at 10% costs about <b>$5,374</b> in interest, roughly $12,000 less.</p>
+<h2>Do this before you sign</h2>
+<ul class="plain">
+<li><b>Ask for the APR and the total payback in writing.</b> New York's Commercial Finance Disclosure Law and California's SB 1235 require many providers, including advance companies, to give you an estimated APR and the total you'll repay.<sup>3</sup></li>
+<li><b>Price one cheaper option first.</b> SBA microloans go up to $50,000 through local nonprofit lenders, and banks and community lenders offer lines of credit. See <a href="/guides/small-business-funding-options.html">your funding options compared</a>.</li>
+<li><b>Check the payment against your cash.</b> A daily payment comes out on slow days too. Run it through the <a href="/calculators/cash-runway.html">cash runway calculator</a> first.</li>
+</ul>
+<p class="sources"><b>Sources</b> (checked December 31, 2026)<br>1. <a href="https://www.nerdwallet.com/business/loans/learn/factor-rate" target="_blank" rel="noopener">NerdWallet: What is a factor rate</a>.<br>2. <a href="https://www.federalreserve.gov/publications/what-small-business-borrowers-find-when-browsing-online-lender-websites.htm" target="_blank" rel="noopener">Federal Reserve: Uncertain Terms, What Small Business Borrowers Find When Browsing Online Lender Websites (December 2019)</a>; figures as summarized in the <a href="https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/publications/small-business/sb-online-lending-experiences-march-2020-webinar.pdf" target="_blank" rel="noopener">Cleveland Fed's presentation</a>.<br>3. <a href="https://www.dfs.ny.gov/reports_and_publications/press_releases/pr202302011" target="_blank" rel="noopener">New York DFS: Commercial Finance Disclosure Law rule</a>; <a href="https://www.consumerfinancemonitor.com/2021/09/29/ny-dfs-proposes-regulation-on-disclosures-for-commercial-financing-transactions/" target="_blank" rel="noopener">Consumer Finance Monitor on New York's law and California's SB 1235</a>.</p>
+<section class="cta"><h2>Want the right lender, not the costly one?</h2><p>We help connect businesses to the right kind of lenders based on their needs, so they avoid merchant cash advances or other predatory loans. Tilo makes introductions only and is not a lender. Book a free 30-minute call.</p><a class="btn book-call" href="https://calendly.com/heytilo/30min" data-where="calculators-mca-cta">Book a free call</a></section><section class="news" aria-label="Tilo newsletter">
+  <div><p class="eyebrow">Free newsletter · Tilo</p><h3>Get capital. Save money. Every weekday.</h3><p>Grants, low-cost loans, bank and card offers, software deals and tax credits, each with the catch and the deadline. A 3-minute read.</p></div>
+  <div class="news-go">
+    <a class="btn" href="https://news.heytilo.ai/cash-planner?utm_source=heytilo.ai&amp;utm_medium=calc-mca&amp;utm_campaign=site">Subscribe free + get the cash planner →</a>
+    <a class="sample" href="https://news.heytilo.ai/">Read past issues</a>
+    <p class="fine">Free to read. Unsubscribe anytime. You'll enter your email once, on Tilo's page.</p>
+  </div>
+</section></div></main>
+<footer><div class="wrap"><span><b style="font-family:var(--body);color:var(--ink);font-size:18px">tilo<span style="color:var(--green)">.</span></b> · New York · <a href="mailto:hello@heytilo.ai">hello@heytilo.ai</a></span><nav aria-label="Footer"><a href="/">Home</a><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="https://www.facebook.com/profile.php?id=61598197923502" rel="noopener">Facebook</a><a href="https://x.com/heytiloai" rel="noopener">X</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+<p class="disc">Calculators and comparisons are for general information, not financial, tax, legal or lending advice. Lenders set their own requirements. QuickBooks is a registered trademark of Intuit Inc. Xero is a trademark of Xero Limited. Clockwork, Fathom and LivePlan are trademarks of their owners. Tilo is not affiliated with or endorsed by them.</p></div></footer>
+<script>
+function num(id){ var v=(document.getElementById(id).value||'').replace(/[$,%x\s]/g,''); if(v==='') return null; var n=Number(v); return isFinite(n)?n:NaN; }
+function money(n){ if(n===null||!isFinite(n)) return '—'; return (n<0?'−$':'$')+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function set(id,t){ document.getElementById(id).textContent=t; }
+function apr(net,pay,n,per){ var lo=1e-9,hi=1; for(var i=0;i<200;i++){ var r=(lo+hi)/2, pv=pay*(1-Math.pow(1+r,-n))/r; if(pv>net) lo=r; else hi=r; } return (lo+hi)/2*per; }
+function calc(){
+  var A=num('amt'), f=num('factor'), fee=num('fee')||0, m=num('months'), per=Number(document.getElementById('freq').value), lr=num('lrate'), lt=num('lterm'), v=document.getElementById('o_verdict');
+  var ids=['o_apr','o_pay','o_cost','o_each','o_loan','o_diff'];
+  if(!(A>0)||!(f>1)||!(m>0)||!(fee>=0&&fee<100)){ ids.forEach(function(i){set(i,'—');}); v.className='verdict'; v.textContent='Enter the advance, a factor rate above 1, and the payback time.'; return; }
+  var P=A*f, n=Math.max(1,Math.round(m*per/12)), each=P/n, net=A*(1-fee/100), cost=P-net, a=apr(net,each,n,per);
+  set('o_apr', (a*100).toFixed(0)+'%'); set('o_pay', money(P)); set('o_cost', money(cost)); set('o_each', money(each)+(per===252?' a business day':' a week'));
+  if(lr>=0&&lt>0){ var r=lr/100/12, k=Math.round(lt*12), p=r===0?A/k:A*r/(1-Math.pow(1+r,-k)), li=p*k-A; set('o_loan', money(li)); set('o_diff', money(cost-li)); } else { set('o_loan','—'); set('o_diff','—'); }
+  v.className='verdict '+(a>=0.5?'bad':a>=0.25?'warn':'good');
+  v.textContent= a>=0.5 ? 'An estimated APR of '+(a*100).toFixed(0)+'% is far above typical bank and SBA loan rates. Price at least one other option before you sign.' : a>=0.25 ? 'An estimated APR of '+(a*100).toFixed(0)+'% is expensive. Compare it with a bank line, an SBA loan or a community lender.' : 'An estimated APR of '+(a*100).toFixed(0)+'%. Still compare it with a bank or SBA quote.';
+}
+['amt','factor','fee','months','freq','lrate','lterm'].forEach(function(id){ document.getElementById(id).addEventListener('input',calc); });
+calc();
+</script>
+
+
+<link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+// "Book a call" opens the Calendly popup (Tilo Discovery Call, 30 min); without the script the link opens Calendly.
+document.querySelectorAll('a.book-call').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var where=a.getAttribute('data-where')||'';
+    if(window.gtag) gtag('event','book_call_click',{location:where});
+    if(!window.Calendly) return;
+    e.preventDefault();
+    Calendly.initPopupWidget({url:a.href+'?hide_gdpr_banner=1&utm_source=heytilo-'+encodeURIComponent(location.pathname.replace(/^\/|\.html$/g,'').replace(/\//g,'-')||'home')+'&utm_medium='+encodeURIComponent(where)});
+  });
+});
+</script>
+</body>
+</html>
