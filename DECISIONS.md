@@ -69,3 +69,4 @@ Business decisions that change what customers see or pay: pricing, plans, brand,
 - Which industry to focus marketing on first. Current lean: HVAC, plumbing and electrical, with automotive and transport as a second test (listings data, 2026-11-10). Not decided.
 - Whether to roll up small bookkeeping and tax firms. Not decided.
 - Bookkeeping "from $499" includes the Tilo app, which costs $799 on its own; wording or pricing to be settled by Philip and Pratibha.
+- 2027-01-01 (Philip): the free call is now named the "Cash & Capital Checkup" (30 minutes: who owes you money and how late, weeks of cash left, which kind of lender fits). Shown on how-it-works.html and the homepage services line. No price.
