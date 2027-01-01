@@ -16,7 +16,7 @@ const pages = [
   frame(1, 'Tilo guide · 2027', `
     <h1 class="cover">Every way to fund a small business, <i>compared</i>.</h1>
     <p class="lede">Grants, SBA loans, banks, community lenders, invoice financing, cards, and the one to avoid. What each is good for, and the catch.</p>
-    <ul class="toc"><li><span>2</span>Start here: match the money to the need</li><li><span>3</span>Grants: free, but rare</li><li><span>4</span>SBA 7(a) loans</li><li><span>5</span>SBA 504 and microloans</li><li><span>6</span>Banks and community lenders</li><li><span>7</span>Invoices, cards and the costly one</li><li><span>8</span>Do this next</li></ul>
+    <ul class="toc"><li><span>2</span>Start here: match the money to the need</li><li><span>3</span>Grants: never repaid, but rare</li><li><span>4</span>SBA 7(a) loans</li><li><span>5</span>SBA 504 and microloans</li><li><span>6</span>Banks and community lenders</li><li><span>7</span>Invoices, cards and the costly one</li><li><span>8</span>Do this next</li></ul>
     <p class="save">Save this. Swipe for all 8 pages.</p>`, 'stone'),
   frame(2, 'Start here', `
     <h2>Match the money to the <i>need</i>.</h2>
@@ -30,7 +30,7 @@ const pages = [
     <tr><td>Fund tech research and development</td><td>SBIR / STTR awards</td></tr>
     <tr><td>Get cash fast after a bank said no</td><td>Community lender (CDFI), not a cash advance</td></tr></table>`),
   frame(3, 'Grants', `
-    <h2>Grants: free money, but <i>rare</i> and specific.</h2>
+    <h2>Grants: never repaid, but <i>rare</i> and specific.</h2>
     <p class="big">The SBA says it does not provide grants for starting or expanding a business.</p>
     <h3>Where real grants come from</h3>
     <ul class="pts"><li><b>Your state and city.</b> Economic development agencies fund hiring, training and local growth programs, each with its own deadline.</li><li><b>Companies and foundations.</b> Contests and grant programs for owners, usually competitive.</li><li><b>SBIR / STTR.</b> Equity-free federal awards for small businesses developing technology, through 11 agencies. Check sbir.gov for what's open.</li></ul>
