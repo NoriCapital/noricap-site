@@ -1,7 +1,8 @@
 {
  "slug": "capital",
- "series": "How to fund your small business in 2027",
- "sources": "Sources: SBA.gov, sbir.gov, cdfifund.gov, Federal Reserve. Checked Dec 31, 2026. Not lending advice.",
+ "series": "Every way to fund a small business",
+ "seriesShort": "Capital",
+ "sources": "Sources: SBA.gov, sbir.gov, cdfifund.gov, Federal Reserve. Checked Dec 31, 2026. Not lending advice; Tilo is not a lender.",
  "cover": {
   "title": "How to fund your small business in 2027",
   "em": "without getting burned",
@@ -11,21 +12,21 @@
   {
    "tag": "start here",
    "title": "Match the money to the need",
-   "stats": [
+   "promise": "Pick the right kind of loan in two minutes, before a lender picks it for you.",
+   "flow": [
     [
-     "$50K",
-     "SBA microloan ceiling"
+     "You",
+     "what it's for"
     ],
     [
-     "$5M",
-     "SBA 7(a) ceiling"
+     "Match",
+     "this page"
     ],
     [
-     "~70%",
-     "APR of a 1.15 cash advance"
+     "Right loan",
+     "lowest cost"
     ]
    ],
-   "idea": "The cheapest money is the one built for what you are paying for. Owners get hurt when they use short, costly money for long-term things, or wait until only the fastest option is left.",
    "listTitle": "What to look at first",
    "list": [
     [
@@ -41,43 +42,41 @@
      "An SBA microloan or a community lender."
     ],
     [
-     "Customers who pay late",
-     "Invoice financing or a line of credit."
-    ],
-    [
-     "Buying a business",
-     "SBA 7(a)."
-    ],
-    [
      "Cash fast after a bank said no",
      "A community lender (CDFI), not a cash advance."
     ]
    ],
-   "todo": [
-    "Write down the next big expense you can see coming.",
-    "Note the date you will need the money.",
-    "Circle which row above it fits."
+   "dos": [
+    "Borrow long for long-life things",
+    "Start looking before you need it",
+    "Compare two offers"
    ],
-   "close": "Long-term things get long-term money."
+   "donts": [
+    "Use short money for a building",
+    "Sign the fastest offer by default",
+    "Judge a loan by its payment"
+   ],
+   "rule": "Long-term things get long-term money.",
+   "prompt": "Here is my situation: I need [amount] for [what], my business is [age] old with [monthly sales] a month. Using this page, tell me the 2 options that fit best, why, and what to ask each lender. Ask me questions first."
   },
   {
    "tag": "grants",
    "title": "Grants: never repaid, but rare",
-   "stats": [
+   "promise": "Where real grants come from, and the three signs a grant offer is a scam.",
+   "flow": [
     [
-     "$0",
-     "SBA grants to start or grow"
+     "State & city",
+     "hiring, training"
     ],
     [
-     "11",
-     "agencies run SBIR/STTR"
+     "Companies",
+     "contests"
     ],
     [
-     "3",
-     "red flags"
+     "SBIR / STTR",
+     "tech R&D"
     ]
    ],
-   "idea": "The SBA says it does not provide grants for starting or expanding a business. Real grants exist, but they pay for a specific thing, in a specific place, by a specific date.",
    "listTitle": "Where real grants come from",
    "list": [
     [
@@ -90,122 +89,144 @@
     ],
     [
      "SBIR and STTR",
-     "Equity-free federal awards for tech research. sbir.gov lists what is open."
+     "Equity-free federal awards for tech research, run through 11 agencies."
+    ],
+    [
+     "Not the SBA",
+     "The SBA does not give grants to start or grow a business."
     ]
    ],
-   "todo": [
-    "Search your state economic development agency for grants.",
-    "Walk away if a \"grant\" asks for a fee first.",
-    "Ignore grant offers that arrive by social media message."
+   "dos": [
+    "Check your state agency first",
+    "Read the deadline and rules",
+    "Treat grants as a bonus"
    ],
-   "close": "Treat grants as a bonus, not a plan."
+   "donts": [
+    "Pay a fee to apply",
+    "Trust a grant found by DM",
+    "Believe a promised approval"
+   ],
+   "rule": "If a grant asks you to pay first, it is not a grant.",
+   "prompt": "I run a [type of business] in [city, state]. List the state, city and industry grant programs I should check, what each pays for, and the official website to verify it. Flag anything that charges a fee."
   },
   {
    "tag": "sba 7(a)",
    "title": "SBA 7(a): the workhorse loan",
-   "stats": [
+   "promise": "Up to $5 million for almost any use. What lenders check before they say yes.",
+   "flow": [
     [
-     "$5M",
-     "maximum loan"
+     "You",
+     "apply"
     ],
     [
-     "1.25x",
-     "coverage many banks want"
+     "Bank",
+     "makes the loan"
     ],
     [
-     "20%+",
-     "owners usually sign a guarantee"
+     "SBA",
+     "guarantees part"
     ]
    ],
-   "idea": "You apply at a bank or lender that makes SBA loans, and the SBA guarantees part of the loan. That guarantee is what helps the lender say yes.",
-   "listTitle": "What to know before you apply",
+   "listTitle": "How it works",
    "list": [
     [
-     "It covers almost anything",
-     "Working capital, equipment, buying a business, refinancing debt."
+     "Apply at a bank or SBA lender",
+     "Not at the SBA itself."
     ],
     [
-     "Rates are not a penalty",
-     "The SBA says rates and fees are generally comparable to non-guaranteed loans."
+     "The SBA guarantees part of the loan",
+     "That helps the lender say yes."
     ],
     [
-     "It takes longer",
-     "More paperwork and a longer wait than a regular bank loan."
+     "Rates are comparable",
+     "The SBA says rates and fees are generally like non-guaranteed loans."
     ],
     [
-     "Coverage matters most",
-     "Lenders check that earnings cover payments. Most 7(a) loans need at least 1.15x."
+     "Coverage decides it",
+     "Many banks want earnings of 1.25x your payments."
     ]
    ],
-   "todo": [
-    "Divide yearly earnings before debt payments by yearly debt payments.",
-    "If it is under 1.25, fix that before you apply.",
-    "Ask two SBA lenders for terms, not one."
+   "dos": [
+    "Work out your coverage first",
+    "Ask two SBA lenders",
+    "Have 3 years of statements ready"
    ],
-   "close": "Apply before you need it, not the week you do."
+   "donts": [
+    "Apply the week you need cash",
+    "Expect a fast yes",
+    "Forget the personal guarantee"
+   ],
+   "rule": "Apply before you need it, not the week you do.",
+   "prompt": "My yearly earnings before debt payments are [amount] and my yearly loan payments would be [amount]. Work out my coverage ratio, tell me if a bank would likely want more, and list what to prepare for an SBA 7(a) application."
   },
   {
-   "tag": "sba 504 + micro",
+   "tag": "504 + micro",
    "title": "Two SBA loans owners miss",
-   "stats": [
+   "promise": "504 for buildings and big equipment. Microloans up to $50,000 for the rest.",
+   "flow": [
     [
-     "$5M+",
-     "504 for some projects"
+     "Building?",
+     "SBA 504"
     ],
     [
-     "$50K",
-     "microloan maximum"
+     "Under $50K?",
+     "Microloan"
     ],
     [
-     "8–13%",
-     "typical microloan rates"
+     "Neither?",
+     "See card 03"
     ]
    ],
-   "idea": "504 loans are long-term and fixed-rate, for buildings and major equipment. Microloans are small loans through nonprofit lenders, often for businesses a bank turned down.",
    "listTitle": "How they compare",
    "list": [
     [
      "504: good for",
-     "Buying, building or renovating property; machinery with 10+ years of life."
+     "Property, or machinery with 10+ years of life. Up to $5M, more for some projects."
     ],
     [
      "504: the catch",
-     "Not for working capital, inventory or rental real estate. 10, 20 or 25-year terms."
+     "Not for working capital, inventory or rental real estate."
     ],
     [
      "Microloan: good for",
-     "Supplies, inventory, furniture, equipment. Average about $13,000."
+     "Supplies, inventory, equipment. Average about $13,000."
     ],
     [
      "Microloan: the catch",
-     "Cannot pay existing debts or buy real estate. Up to 7 years."
+     "Rates generally 8% to 13%; can't pay old debts or buy real estate."
     ]
    ],
-   "todo": [
-    "Buying property? Ask a Certified Development Company about 504.",
-    "Need under $50,000? Find an SBA microlender near you.",
-    "Ask each lender for the APR in writing."
+   "dos": [
+    "Ask a Certified Development Company",
+    "Find an SBA microlender nearby",
+    "Get the APR in writing"
    ],
-   "close": "Small loans and big buildings both have an SBA route."
+   "donts": [
+    "Use 504 for inventory",
+    "Use a microloan to pay old debt",
+    "Skip comparing two lenders"
+   ],
+   "rule": "Small loans and big buildings both have an SBA route.",
+   "prompt": "I want to [buy a building / buy equipment / borrow under $50,000] for [purpose]. Tell me whether an SBA 504 loan or an SBA microloan fits, the catch for my case, and how to find a lender near [city, state]."
   },
   {
    "tag": "banks + cdfis",
    "title": "Banks and community lenders",
-   "stats": [
+   "promise": "The line of credit to open before a slow month, and who lends when banks say no.",
+   "flow": [
     [
-     "1.25x",
-     "coverage many banks want"
+     "Bank said yes",
+     "line of credit"
     ],
     [
-     "CDFI",
-     "Treasury-certified lenders"
+     "Bank said no",
+     "CDFI"
     ],
     [
-     "APR",
-     "the number to ask for"
+     "Equipment",
+     "financing"
     ]
    ],
-   "idea": "A line of credit is the right tool for ups and downs. Community lenders (CDFIs) lend to owners banks turn down, often with coaching included.",
    "listTitle": "Three options",
    "list": [
     [
@@ -214,87 +235,99 @@
     ],
     [
      "Community lender (CDFI)",
-     "Find one with \"Find CDFIs in your community\" at cdfifund.gov."
+     "Treasury-certified. Find one at cdfifund.gov."
     ],
     [
      "Equipment financing",
-     "The equipment secures the deal. Leased gear is not yours until the end."
+     "The equipment secures the deal. Leased gear isn't yours until the end."
     ]
    ],
-   "todo": [
-    "Ask your bank what a line of credit needs today.",
-    "Look up the CDFIs in your area.",
-    "Compare total cost, not the monthly payment."
+   "dos": [
+    "Open a line while times are good",
+    "Ask a CDFI after a bank no",
+    "Compare total cost"
    ],
-   "close": "Open a line before the slow month, not during it."
+   "donts": [
+    "Wait for the slow month",
+    "Assume no bank means no loan",
+    "Compare only monthly payments"
+   ],
+   "rule": "Open a line before the slow month, not during it.",
+   "prompt": "My bank [said yes / said no] to [amount] for [purpose]. Explain whether a line of credit, a community lender (CDFI) or equipment financing fits better, and the questions to ask each. I'm in [city, state]."
   },
   {
    "tag": "the costly one",
-   "title": "Invoices, cards and cash advances",
-   "stats": [
+   "title": "The cash advance trap",
+   "promise": "A 1.35 factor sounds like 35%. Paid daily over 9 months, it's about 84% a year.*",
+   "flow": [
     [
-     "1.1–1.5",
-     "typical factor rate"
+     "$50,000",
+     "advance"
     ],
     [
-     "~70%",
-     "APR the Fed found at 1.15"
+     "x 1.35",
+     "factor rate"
     ],
     [
-     "84%",
-     "a 1.35 factor over 9 months*"
+     "$67,500",
+     "paid back"
     ]
    ],
-   "idea": "Fast money is the most expensive. A merchant cash advance is priced with a factor rate and repaid out of your sales every day or week.",
    "listTitle": "Know the catch",
    "list": [
     [
-     "Invoice financing",
-     "Cash now against unpaid invoices. Fees add up if customers pay slowly."
+     "Factor rates run 1.1 to 1.5",
+     "Repaid daily or weekly from your sales."
     ],
     [
-     "0% intro business card",
-     "Fine for short gaps. The rate jumps when the intro ends."
+     "The Fed's finding",
+     "A 1.15 factor rate worked out to about 70% APR."
     ],
     [
-     "Merchant cash advance",
-     "A 1.35 factor on $50,000 means repaying $67,500."
+     "Ask for the cost in writing",
+     "New York and California require many providers to show it."
     ],
     [
-     "Ask for the APR",
-     "New York and California require many providers to show a cost figure."
+     "Cheaper first",
+     "Invoice financing, a line of credit or a CDFI usually cost less."
     ]
    ],
-   "todo": [
-    "If you have an advance now, ask for its APR in writing.",
-    "Price one cheaper option before you sign anything fast.",
-    "Never use a card as a long-term loan."
+   "dos": [
+    "Ask for the APR in writing",
+    "Price one cheaper option",
+    "Read the daily payment amount"
    ],
-   "close": "*Example, run in a calculator. Not any one lender's quote."
+   "donts": [
+    "Sign the same day",
+    "Take a second advance to pay the first",
+    "Trust 'no credit check' as a feature"
+   ],
+   "rule": "Price one cheaper option before you sign anything fast. (*Example, run in a calculator.)",
+   "prompt": "I was offered [amount] at a factor rate of [x] repaid [daily/weekly] over [months]. Work out the total cost, the payment, and the approximate APR, then list cheaper options I should check first."
   },
   {
    "tag": "do this next",
    "title": "Five steps before you borrow",
-   "stats": [
+   "promise": "The owners who borrow well start before they need the money. Here's how.",
+   "flow": [
     [
-     "13",
-     "weeks of cash to map"
+     "Forecast",
+     "13 weeks"
     ],
     [
-     "2",
-     "options to price"
+     "Match",
+     "the need"
     ],
     [
-     "$0",
-     "cost of SBDC or SCORE help"
+     "Price",
+     "two offers"
     ]
    ],
-   "idea": "The owners who borrow well are rarely smarter. They just start looking before they need the money.",
    "listTitle": "The five steps",
    "list": [
     [
      "Know your cash",
-     "A 13-week forecast shows when you will need money and how much."
+     "A 13-week forecast shows when you'll need money, and how much."
     ],
     [
      "Match the need",
@@ -302,23 +335,25 @@
     ],
     [
      "Price two options",
-     "Compare APR and total cost, not the monthly payment."
+     "Compare APR and total cost, not the payment."
     ],
     [
      "Get free help",
-     "An SBDC or SCORE mentor can review your application."
-    ],
-    [
-     "Check your coverage",
-     "Under 1.25x and many banks will hesitate."
+     "An SBDC or SCORE mentor can review your application at no cost."
     ]
    ],
-   "todo": [
-    "Get the free 13-week cash planner at heytilo.ai.",
-    "Save your nearest SBDC or SCORE contact.",
-    "Book a free call at heytilo.ai to match the right lender."
+   "dos": [
+    "Get the free 13-week planner at heytilo.ai",
+    "Save your SBDC contact",
+    "Book a free call to match a lender"
    ],
-   "close": "Free weekday email on getting capital and saving money: heytilo.ai"
+   "donts": [
+    "Borrow in a panic",
+    "Take the first offer",
+    "Skip checking coverage (1.25x)"
+   ],
+   "rule": "Free weekday email on getting capital and saving money: heytilo.ai",
+   "prompt": "Act as my small business finance coach. My business: [type], [monthly sales], [monthly costs], cash today [amount]. Build a 13-week cash forecast with me, week by week, and tell me when and how much I'd need to borrow."
   }
  ]
 }
