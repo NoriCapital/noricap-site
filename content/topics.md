@@ -54,7 +54,7 @@ page for. If a state or city has too little to fill a real guide, tick it "skipp
 ### Local (one guide per city: city, county and local nonprofit loan funds)
 - [x] Small business loans in New York City (2026-12-30, https://heytilo.ai/guides/new-york-city-small-business-loans.html)
 - [x] Small business loans in Los Angeles (2026-12-31, https://heytilo.ai/guides/los-angeles-small-business-loans.html)
-- [ ] Small business loans in Chicago
+- [x] Small business loans in Chicago (2027-01-01, https://heytilo.ai/guides/chicago-small-business-loans.html)
 - [ ] Small business loans in Houston
 - [ ] Small business loans in Phoenix
 - [ ] Small business loans in Philadelphia
