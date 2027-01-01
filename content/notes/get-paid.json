@@ -1,0 +1,363 @@
+{
+ "slug": "get-paid",
+ "series": "10 emails to get paid faster",
+ "seriesShort": "Get paid",
+ "sources": "Sources: fiscal.treasury.gov, ecfr.gov (5 CFR 1315), irs.gov (Topic 453). Checked Jan 1, 2027. Examples are illustrations. Not legal or tax advice.",
+ "cover": {
+  "title": "Get your invoices paid faster:",
+  "em": "10 emails to copy",
+  "sub": "From the invoice itself to a calm final notice"
+ },
+ "cards": [
+  {
+   "tag": "emails 1-3",
+   "title": "Get paid before it's late",
+   "promise": "Three short emails that catch most payment problems while there's still time.",
+   "flow": [
+    [
+     "Invoice",
+     "with a date"
+    ],
+    [
+     "3 days before",
+     "heads-up"
+    ],
+    [
+     "Due day",
+     "pay link"
+    ]
+   ],
+   "listTitle": "What each email says",
+   "list": [
+    [
+     "The invoice",
+     "Amount, a real due date, how to pay, \"reply if anything needs to change.\""
+    ],
+    [
+     "Three days before",
+     "\"Is it on track? Need a W-9 or a new PO?\""
+    ],
+    [
+     "On the due date",
+     "\"It's due today. Here's the payment link again.\""
+    ],
+    [
+     "Send it to the payer",
+     "Ask for the accounts payable email on day one."
+    ]
+   ],
+   "dos": [
+    "Write \"due [date]\", not net 30",
+    "Add a payment link",
+    "Include their PO number"
+   ],
+   "donts": [
+    "Send it only to whoever ordered",
+    "Sound annoyed in a first reminder",
+    "Send an invoice you haven't checked"
+   ],
+   "rule": "An unclear invoice is a late invoice.",
+   "prompt": "Write a short, warm invoice email from me, [name] at [business], to [customer] for [amount], due [date], for [work done]. Then write the reminder for 3 days before and the one for the due date."
+  },
+  {
+   "tag": "emails 4-5",
+   "title": "Just late: ask, don't accuse",
+   "promise": "Most invoices 1 to 2 weeks late are stuck, not refused. Two emails find the blockage.",
+   "flow": [
+    [
+     "Day 7",
+     "where is it?"
+    ],
+    [
+     "Day 14",
+     "any problem?"
+    ],
+    [
+     "Unstuck",
+     "paid"
+    ]
+   ],
+   "listTitle": "What each email says",
+   "list": [
+    [
+     "A week late",
+     "\"I haven't seen payment yet. Could you check where it is?\""
+    ],
+    [
+     "Two weeks late",
+     "\"Is there a problem with the invoice or the work I should fix?\""
+    ],
+    [
+     "Ask for a date",
+     "\"When can I expect payment?\""
+    ],
+    [
+     "Copy accounts payable",
+     "Not their boss. Not yet."
+    ]
+   ],
+   "dos": [
+    "Assume it's stuck, not refused",
+    "Offer to fix the invoice",
+    "Ask for a payment date"
+   ],
+   "donts": [
+    "Accuse anyone",
+    "Copy in their boss yet",
+    "Wait a month to ask"
+   ],
+   "rule": "Find the blockage before you push.",
+   "prompt": "Invoice [number] for [amount] to [customer] is [7 or 14] days late. Write a short, polite email asking where it is and whether anything needs fixing. Keep it under 80 words."
+  },
+  {
+   "tag": "email 6",
+   "title": "30 days late: get a date",
+   "promise": "\"We'll look into it\" isn't a plan. One email turns it into a payment date.",
+   "flow": [
+    [
+     "Day 30",
+     "ask for a date"
+    ],
+    [
+     "Statement",
+     "attached"
+    ],
+    [
+     "A date",
+     "in writing"
+    ]
+   ],
+   "listTitle": "What the email says",
+   "list": [
+    [
+     "Subject",
+     "\"Payment date for invoice [number].\""
+    ],
+    [
+     "The ask",
+     "\"Can you confirm the date it will be paid?\""
+    ],
+    [
+     "Attach",
+     "A copy of the invoice and a statement of what's open."
+    ],
+    [
+     "Then",
+     "Put the date they give you in your calendar."
+    ]
+   ],
+   "dos": [
+    "Ask for one specific date",
+    "Attach the statement",
+    "Follow up the day after"
+   ],
+   "donts": [
+    "Accept \"soon\"",
+    "Let it slide to day 60",
+    "Send an angry reply"
+   ],
+   "rule": "A date on the calendar beats a promise in the air.",
+   "prompt": "[Customer] owes [amount] on invoice [number], now 30 days late. Write a firm but friendly email asking them to confirm a payment date, mentioning the attached statement. Under 80 words."
+  },
+  {
+   "tag": "emails 7-8",
+   "title": "Offer a plan, then confirm it",
+   "promise": "Split a big invoice into two dates, and lock in what they agreed the same day.",
+   "flow": [
+    [
+     "Big invoice",
+     "hard to pay"
+    ],
+    [
+     "Split",
+     "2 dates"
+    ],
+    [
+     "Confirm",
+     "in writing"
+    ]
+   ],
+   "listTitle": "What each email says",
+   "list": [
+    [
+     "The plan",
+     "\"I can split it: [amount] by [date] and [amount] by [date].\""
+    ],
+    [
+     "Leave a door open",
+     "\"Or pay it all by [date] if that's easier.\""
+    ],
+    [
+     "The confirmation",
+     "\"Confirming what we agreed: [amount] by [date], by [method].\""
+    ],
+    [
+     "Ask them to flag changes",
+     "\"Let me know if anything changes.\""
+    ]
+   ],
+   "dos": [
+    "Offer a plan you can afford",
+    "Confirm every call by email",
+    "Check the day after each date"
+   ],
+   "donts": [
+    "Treat a promise as cash",
+    "Agree a plan by phone only",
+    "Offer more time than you can wait"
+   ],
+   "rule": "A promise is not cash until it lands.",
+   "prompt": "[Customer] owes [amount] and says paying at once is hard. I can wait until [latest date]. Write an email offering a 2-part plan, then a short email confirming the plan after our call."
+  },
+  {
+   "tag": "emails 9-10",
+   "title": "The last two: calm and true",
+   "promise": "At 45 to 60 days: a clear next step, and only one you will actually take.",
+   "flow": [
+    [
+     "Day 45",
+     "pause new work"
+    ],
+    [
+     "Day 60",
+     "final notice"
+    ],
+    [
+     "Next step",
+     "you really take"
+    ]
+   ],
+   "listTitle": "What each email says",
+   "list": [
+    [
+     "Pausing work",
+     "\"Until it's paid or we've agreed a plan, I'll need to hold new orders.\""
+    ],
+    [
+     "Final notice",
+     "\"If I don't hear from you by [date], I'll [the next step].\""
+    ],
+    [
+     "Keep the door open",
+     "\"I'd prefer to settle it directly, and I'm happy to agree a plan.\""
+    ],
+    [
+     "Late fees",
+     "Only if your signed terms already said so."
+    ]
+   ],
+   "dos": [
+    "Name a real next step",
+    "Give a date to reply by",
+    "Add late terms to future jobs"
+   ],
+   "donts": [
+    "Threaten what you won't do",
+    "Add fees nobody agreed to",
+    "Write in anger"
+   ],
+   "rule": "Never say you'll do something you won't.",
+   "prompt": "Invoice [number] for [amount] is [days] days late with no reply. My terms say [late terms, or none]. My real next step is [step]. Write a calm final notice with a reply-by date of [date]."
+  },
+  {
+   "tag": "federal",
+   "title": "The government pays interest",
+   "promise": "Selling to a federal agency? Pay late and it owes you interest: 5.50% a year for Jan to Jun 2027.",
+   "flow": [
+    [
+     "Proper invoice",
+     "received"
+    ],
+    [
+     "30 days",
+     "usual due date"
+    ],
+    [
+     "Late?",
+     "5.50% interest"
+    ]
+   ],
+   "listTitle": "How the Prompt Payment Act works",
+   "list": [
+    [
+     "Due date",
+     "Generally 30 days after a proper invoice, unless the contract sets another."
+    ],
+    [
+     "Interest is automatic",
+     "The agency must pay it whether or not you ask."
+    ],
+    [
+     "The rate",
+     "Treasury sets it every 6 months: 5.50% for Jan to Jun 2027."
+    ],
+    [
+     "The clock",
+     "Starts only with a proper invoice. Follow the contract's instructions."
+    ]
+   ],
+   "dos": [
+    "Invoice exactly as the contract says",
+    "Keep proof of the date received",
+    "Check the interest on late payments"
+   ],
+   "donts": [
+    "Skip required invoice details",
+    "Assume the clock already started",
+    "Forget to check the remittance"
+   ],
+   "rule": "The 30 days start with a proper invoice, not a quick one.",
+   "prompt": "I invoiced [agency] [amount] on [date] under contract [number]. It was paid on [date]. Using the Prompt Payment Act and a 5.50% rate, tell me if interest was owed and what to check on the remittance."
+  },
+  {
+   "tag": "do this next",
+   "title": "Three steps this week",
+   "promise": "Example: cut average payment time from 52 to 38 days on $60,000 a month and free about $27,600.*",
+   "flow": [
+    [
+     "List",
+     "open invoices"
+    ],
+    [
+     "Send",
+     "the right email"
+    ],
+    [
+     "Fix",
+     "new invoices"
+    ]
+   ],
+   "listTitle": "The three steps",
+   "list": [
+    [
+     "Sort open invoices",
+     "By days past due, oldest first."
+    ],
+    [
+     "Send the matching email",
+     "Every invoice over 7 days late gets one, with a real date."
+    ],
+    [
+     "Fix every new invoice",
+     "A due date, the payer's email and a payment link."
+    ],
+    [
+     "Taxes",
+     "Writing off a bad debt? The IRS rules depend on your accounting method. Ask your accountant."
+    ]
+   ],
+   "dos": [
+    "Get the free cash planner at heytilo.ai",
+    "Chase every week, same day",
+    "Book a free call to review who owes you"
+   ],
+   "donts": [
+    "Let invoices age quietly",
+    "Skip the heads-up email",
+    "Write off a debt without advice"
+   ],
+   "rule": "Ask sooner, and ask every time. (*Example, arithmetic run in code.)",
+   "prompt": "Here are my open invoices: [customer, amount, due date for each]. Sort them by days late, tell me which of the 10 emails each one needs today, and draft them."
+  }
+ ]
+}
