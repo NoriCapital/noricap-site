@@ -42,7 +42,7 @@ ${fs.existsSync(path.join(fonts,'dm-sans-latin-700-normal.woff2')) ? ff('DM Sans
 ${photoCss}
 </style></head><body><div class="top"><div class="brand"><div class="m">T</div>tilo</div><div class="k">${esc(kicker)}</div></div>
 <div><div class="big">${esc(big)}</div><div class="sub">${esc(sub)}</div></div>
-<div class="bot"><span>news.heytilo.ai</span><span>Funding guide</span></div></body></html>`;
+<div class="bot"><span>news.heytilo.ai</span><span>${process.env.COVER_FOOT || "Funding guide"}</span></div></body></html>`;
 (async () => {
   const out = path.join(__dirname, '..', '..', 'img', 'news', `${slug}.jpg`);
   const tmp = path.join(require('os').tmpdir(), `cover-${slug}.html`);
